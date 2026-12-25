@@ -1,0 +1,21 @@
+FURIAZONE — pacote PWA para preparar o APK
+
+1. Envie TODOS os arquivos desta pasta para a raiz do repositório Zonedefuria:
+   - index.html
+   - manifest.webmanifest
+   - service-worker.js
+   - icon-192.png
+   - icon-512.png
+
+2. Confirme as alterações (Commit changes) na branch principal.
+
+3. Aguarde o GitHub Pages publicar e teste:
+   https://silvadavisantos248-cpu.github.io/Zonedefuria/
+
+4. Depois que o endereço abrir, use o PWABuilder (https://www.pwabuilder.com/)
+   no navegador para empacotar a PWA para Android.
+
+Observações:
+- O jogo foi copiado sem alterar sua lógica.
+- O jogo usa Three.js e a fonte Russo One por CDN; portanto, esta versão depende de internet.
+- O pacote prepara a PWA, não contém um APK já compilado/assinado.
